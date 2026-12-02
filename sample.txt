@@ -1,0 +1,46 @@
+FPL20 - Sample Input/Output
+
+TEST CASE 1 - Eligible Students
+Input:
+4
+Asha 80 90
+Ravi 55 80
+Meera 90 85
+Karan 65 70
+
+Output:
+Eligible Students:
+Name Marks Attendance
+Meera 90 85
+Asha 80 90
+Total Eligible: 2
+
+
+TEST CASE 2 - No Eligible Students
+Input:
+3
+A 50 90
+B 60 70
+C 45 60
+
+Output:
+No Eligible Students
+Total Eligible: 0
+
+
+TEST CASE 3 - Tied Marks
+Input:
+4
+Rohan 80 90
+Aman 80 85
+Zoya 75 80
+Neha 80 95
+
+Output:
+Eligible Students:
+Name Marks Attendance
+Aman 80 85
+Neha 80 95
+Rohan 80 90
+Zoya 75 80
+Total Eligible: 4
